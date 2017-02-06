@@ -1,5 +1,3 @@
-# Resource for Learning
-
 ## Learning Web Development
 
 [MDN: Learn web development](https://developer.mozilla.org/en-US/docs/Learn)
